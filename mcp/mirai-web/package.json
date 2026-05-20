@@ -1,0 +1,38 @@
+{
+  "name": "ycombinator-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Y Combinator (ycombinator.com) — browse the startup directory, search the library, read the blog, and explore YC workflows via AI agents.",
+  "main": "dist/index.js",
+  "bin": {
+    "ycombinator-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-fetch": "^2.6.11",
+    "@types/cheerio": "^0.22.35",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [
+    "mcp",
+    "ycombinator",
+    "yc",
+    "startups",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
